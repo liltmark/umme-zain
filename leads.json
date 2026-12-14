@@ -1,0 +1,161 @@
+{
+ "updatedAt": "15 Dec 2026 01:06 PKT",
+ "leads": [
+  {
+   "city": "Calgary",
+   "country": "Canada",
+   "budget": "",
+   "need": "Two beginner children aged 8 and 5 need an online Quran teacher and are available from 5pm to 7pm.",
+   "fit": "suitable",
+   "fitNote": "",
+   "sourcePlatform": "TeacherOn",
+   "sourceUrl": "https://www.teacheron.com/jobs/online-quran_pak-tutor-jobs",
+   "name": "",
+   "phone": "",
+   "email": ""
+  },
+  {
+   "city": "Birmingham",
+   "country": "UK",
+   "budget": "",
+   "need": "Young girls need an online Quran teacher.",
+   "fit": "suitable",
+   "fitNote": "",
+   "sourcePlatform": "TeacherOn",
+   "sourceUrl": "https://www.teacheron.com/tajweed_and_quran-tutor-jobs?p=3",
+   "name": "",
+   "phone": "",
+   "email": ""
+  },
+  {
+   "city": "Romford",
+   "country": "UK",
+   "budget": "",
+   "need": "A 13-year-old boy needs an online Quran and Islamic studies teacher with strong spoken English for Quran and dua memorisation, tafsir, hadith, aqeedah and fiqh.",
+   "fit": "check",
+   "fitNote": "Student is a 13-year-old boy and wants broader Islamic studies beyond Qaida, Nazra, Hifz and Tajweed, so confirm fit first.",
+   "sourcePlatform": "TeacherOn",
+   "sourceUrl": "https://www.teacheron.com/jobs/online-quran_pak-tutor-jobs",
+   "name": "",
+   "phone": "",
+   "email": ""
+  },
+  {
+   "city": "Yardley, Birmingham",
+   "country": "UK",
+   "budget": "$20/hour",
+   "need": "An 11-year-old son who has learnt some Qaida needs a Quran and Qaida teacher to come to the home twice a week for one-hour in-person lessons.",
+   "fit": "not_suitable",
+   "fitNote": "In-person home lessons only; they specifically do not want online classes.",
+   "sourcePlatform": "TeacherOn",
+   "sourceUrl": "https://www.teacheron.com/home-quran_islamiyat_and_arabic-tutor-jobs",
+   "name": "",
+   "phone": "",
+   "email": ""
+  },
+  {
+   "city": "Erdington, Birmingham",
+   "country": "UK",
+   "budget": "",
+   "need": "Three daughters aged 9, 7 and 6 need a Sunni female Quran teacher with an Enhanced DBS to teach Qaida and Quran with Tajweed at their home in Erdington.",
+   "fit": "not_suitable",
+   "fitNote": "They want lessons at their home in Erdington, not online.",
+   "sourcePlatform": "TeacherOn",
+   "sourceUrl": "https://www.teacheron.com/islamic_arabic1-tutor-jobs",
+   "name": "",
+   "phone": "",
+   "email": ""
+  },
+  {
+   "city": "Scarborough, Toronto",
+   "country": "Canada",
+   "budget": "",
+   "need": "A beginner 7-year-old daughter needs one-on-one Arabic, Quran and Islamic lessons at home in the Port Union area for a few hours a week.",
+   "fit": "not_suitable",
+   "fitNote": "In-person lessons at their home only.",
+   "sourcePlatform": "TeacherOn",
+   "sourceUrl": "https://www.teacheron.com/islamic_arabic1-tutor-jobs",
+   "name": "",
+   "phone": "",
+   "email": ""
+  },
+  {
+   "city": "Watford",
+   "country": "UK",
+   "budget": "",
+   "need": "A 4-year-old daughter who has picked up Al-Fatihah and Al-Ikhlas needs a local teacher for in-person Quran and Arabic lessons.",
+   "fit": "not_suitable",
+   "fitNote": "They want a local teacher for in-person lessons, not online classes.",
+   "sourcePlatform": "TeacherOn",
+   "sourceUrl": "https://www.teacheron.com/tajweed_and_quran-tutor-jobs?p=3",
+   "name": "",
+   "phone": "",
+   "email": ""
+  },
+  {
+   "city": "Manhattan",
+   "country": "USA",
+   "budget": "",
+   "need": "A student in Manhattan needs an online female tutor for English, Urdu and Quran Tajweed, from the USA only.",
+   "fit": "not_suitable",
+   "fitNote": "They require a female tutor located in the USA only.",
+   "sourcePlatform": "TeacherOn",
+   "sourceUrl": "https://www.teacheron.com/jobs/online-quran_pak-tutor-jobs",
+   "name": "",
+   "phone": "",
+   "email": ""
+  }
+ ],
+ "platforms": [
+  {
+   "name": "TeacherOn",
+   "accountStatus": "password_pending",
+   "url": "https://www.teacheron.com/jobs/online-quran_pak-tutor-jobs"
+  },
+  {
+   "name": "GetQuranTutor",
+   "accountStatus": "password_pending",
+   "url": "https://www.getqurantutor.com/"
+  },
+  {
+   "name": "Superprof",
+   "accountStatus": "not_started",
+   "url": "https://www.superprof.com/blog/tutor-on-superprof/"
+  },
+  {
+   "name": "Preply",
+   "accountStatus": "not_started",
+   "url": "https://preply.com/en/teach"
+  },
+  {
+   "name": "italki",
+   "accountStatus": "not_started",
+   "url": "https://almnha.com/en/teach-arabic-online/"
+  },
+  {
+   "name": "NoorQuran",
+   "accountStatus": "not_started",
+   "url": "https://www.thenoorquran.com/become-a-scholar"
+  },
+  {
+   "name": "Gumtree UK",
+   "accountStatus": "not_started",
+   "url": "https://www.gumtree.com/community/classes?sort=date"
+  },
+  {
+   "name": "Gumtree Australia",
+   "accountStatus": "not_started",
+   "url": "https://www.gumtree.com.au/s-learning-tutoring/c21157?ad=offering"
+  },
+  {
+   "name": "Craigslist USA",
+   "accountStatus": "not_started",
+   "url": ""
+  },
+  {
+   "name": "Guru.com",
+   "accountStatus": "not_started",
+   "url": "https://www.guru.com/d/freelancers/skill/learn-quran/pg/2/"
+  }
+ ]
+}
