@@ -1,6 +1,19 @@
 {
- "updatedAt": "15 Dec 2026 01:06 PKT",
+ "updatedAt": "15 Dec 2026 08:45 PKT",
  "leads": [
+  {
+   "city": "Calgary",
+   "country": "Canada",
+   "budget": "",
+   "need": "Parent seeks an online Quran teacher for beginners for 2 kids aged 8 and 5, available from 5pm to 7pm.",
+   "fit": "suitable",
+   "fitNote": "",
+   "sourcePlatform": "TeacherOn",
+   "sourceUrl": "https://www.teacheron.com/jobs/online-quran_pak-tutor-jobs",
+   "name": "",
+   "phone": "",
+   "email": ""
+  },
   {
    "city": "Calgary",
    "country": "Canada",
@@ -41,14 +54,40 @@
    "email": ""
   },
   {
-   "city": "Yardley, Birmingham",
+   "city": "Erdington",
+   "country": "UK",
+   "budget": "",
+   "need": "Parent seeks a Sunni female Quran teacher with an Enhanced DBS to teach Qaida and Quran with Tajweed to three daughters aged 9, 7 and 6 at home in Erdington.",
+   "fit": "not_suitable",
+   "fitNote": "Teaching required at their home in Erdington, not online.",
+   "sourcePlatform": "TeacherOn",
+   "sourceUrl": "https://www.teacheron.com/islamic_arabic1-tutor-jobs",
+   "name": "",
+   "phone": "",
+   "email": ""
+  },
+  {
+   "city": "Scarborough",
+   "country": "Canada",
+   "budget": "",
+   "need": "Parent seeks an Arabic, Quran and Islamic tutor for their beginner 7-year-old daughter for one-on-one lessons at home in the Port Union area, a few hours a week.",
+   "fit": "not_suitable",
+   "fitNote": "In-person only at their home.",
+   "sourcePlatform": "TeacherOn",
+   "sourceUrl": "https://www.teacheron.com/islamic_arabic1-tutor-jobs",
+   "name": "",
+   "phone": "",
+   "email": ""
+  },
+  {
+   "city": "Yardley",
    "country": "UK",
    "budget": "$20/hour",
-   "need": "An 11-year-old son who has learnt some Qaida needs a Quran and Qaida teacher to come to the home twice a week for one-hour in-person lessons.",
+   "need": "Parent seeks a Quran/Qaida teacher for their 11-year-old son, who has learnt some Qaida, for two one-hour in-person lessons a week at home.",
    "fit": "not_suitable",
-   "fitNote": "In-person home lessons only; they specifically do not want online classes.",
+   "fitNote": "In-person only at home; explicitly says not to contact if offering online classes.",
    "sourcePlatform": "TeacherOn",
-   "sourceUrl": "https://www.teacheron.com/home-quran_islamiyat_and_arabic-tutor-jobs",
+   "sourceUrl": "https://www.teacheron.com/home-quran_memorization_arabic-tutor-jobs",
    "name": "",
    "phone": "",
    "email": ""
@@ -80,14 +119,14 @@
    "email": ""
   },
   {
-   "city": "Watford",
+   "city": "Yardley, Birmingham",
    "country": "UK",
-   "budget": "",
-   "need": "A 4-year-old daughter who has picked up Al-Fatihah and Al-Ikhlas needs a local teacher for in-person Quran and Arabic lessons.",
+   "budget": "$20/hour",
+   "need": "An 11-year-old son who has learnt some Qaida needs a Quran and Qaida teacher to come to the home twice a week for one-hour in-person lessons.",
    "fit": "not_suitable",
-   "fitNote": "They want a local teacher for in-person lessons, not online classes.",
+   "fitNote": "In-person home lessons only; they specifically do not want online classes.",
    "sourcePlatform": "TeacherOn",
-   "sourceUrl": "https://www.teacheron.com/tajweed_and_quran-tutor-jobs?p=3",
+   "sourceUrl": "https://www.teacheron.com/home-quran_islamiyat_and_arabic-tutor-jobs",
    "name": "",
    "phone": "",
    "email": ""
@@ -101,6 +140,19 @@
    "fitNote": "They require a female tutor located in the USA only.",
    "sourcePlatform": "TeacherOn",
    "sourceUrl": "https://www.teacheron.com/jobs/online-quran_pak-tutor-jobs",
+   "name": "",
+   "phone": "",
+   "email": ""
+  },
+  {
+   "city": "Watford",
+   "country": "UK",
+   "budget": "",
+   "need": "A 4-year-old daughter who has picked up Al-Fatihah and Al-Ikhlas needs a local teacher for in-person Quran and Arabic lessons.",
+   "fit": "not_suitable",
+   "fitNote": "They want a local teacher for in-person lessons, not online classes.",
+   "sourcePlatform": "TeacherOn",
+   "sourceUrl": "https://www.teacheron.com/tajweed_and_quran-tutor-jobs?p=3",
    "name": "",
    "phone": "",
    "email": ""
