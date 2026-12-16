@@ -1,5 +1,5 @@
 {
- "updatedAt": "15 Dec 2026 08:45 PKT",
+ "updatedAt": "16 Dec 2026 08:45 PKT",
  "leads": [
   {
    "city": "Calgary",
@@ -49,6 +49,19 @@
    "fitNote": "Student is a 13-year-old boy and wants broader Islamic studies beyond Qaida, Nazra, Hifz and Tajweed, so confirm fit first.",
    "sourcePlatform": "TeacherOn",
    "sourceUrl": "https://www.teacheron.com/jobs/online-quran_pak-tutor-jobs",
+   "name": "",
+   "phone": "",
+   "email": ""
+  },
+  {
+   "city": "Toronto (Scarborough)",
+   "country": "Canada",
+   "budget": "",
+   "need": "7-year-old beginner daughter needs one-on-one Arabic, Quran and Islamic lessons at home in the Port Union area for a few hours a week.",
+   "fit": "not_suitable",
+   "fitNote": "In-person only at the family's home.",
+   "sourcePlatform": "TeacherOn",
+   "sourceUrl": "https://www.teacheron.com/islamic_arabic1-tutor-jobs",
    "name": "",
    "phone": "",
    "email": ""
