@@ -1,6 +1,19 @@
 {
- "updatedAt": "18 Dec 2026 08:45 PKT",
+ "updatedAt": "19 Dec 2026 08:45 PKT",
  "leads": [
+  {
+   "city": "Buffalo",
+   "country": "USA",
+   "budget": "",
+   "need": "Parent wants online Quran lessons for their daughters to improve Quran reading and Tajweed, memorize the Quran, and better understand its meaning and teachings.",
+   "fit": "suitable",
+   "fitNote": "",
+   "sourcePlatform": "TeacherOn",
+   "sourceUrl": "https://www.teacheron.com/jobs/online-quran_pak-tutor-jobs",
+   "name": "",
+   "phone": "",
+   "email": ""
+  },
   {
    "city": "Calgary",
    "country": "Canada",
